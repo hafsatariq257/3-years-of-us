@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3 Years of Us – Aiz & Hafsa</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Poppins&family=Dancing+Script&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:Poppins;
+    background: linear-gradient(135deg,#b3d9ff,#ffc0cb,#d6b3ff);
+    color:#333;
+    overflow-x:hidden;
+}
+
+h1,h2{
+    font-family:Allura;
+    text-align:center;
+    color:#5a2a82;
+}
+
+.section{
+    padding:40px 20px;
+    max-width:900px;
+    margin:auto;
+}
+
+.cloud{
+    background:rgba(255,255,255,0.7);
+    border-radius:50px;
+    padding:20px;
+    margin:20px 0;
+    position:relative;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.cloud:before,.cloud:after{
+    content:"";
+    position:absolute;
+    background:white;
+    border-radius:50%;
+}
+
+.cloud:before{
+    width:60px;height:60px;
+    top:-30px;left:40px;
+}
+.cloud:after{
+    width:80px;height:80px;
+    top:-40px;right:40px;
+}
+
+.gallery{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+.img-box{
+    position:relative;
+    text-align:center;
+}
+
+.box img {
+  width:80%;
+  height:200px;
+  object-fit: contain;
+  background:#fff;
+}
+
+
+.caption{
+    margin-top:10px;
+    font-family:Dancing Script;
+    font-size:20px;
+}
+
+.urdu{
+    font-family:'Noto Nastaliq Urdu';
+    font-size:20px;
+}
+
+.hearts{
+    position:fixed;
+    top:0;left:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+}
+
+.final{
+    background:linear-gradient(135deg,#ffc0cb,#d6b3ff);
+    border-radius:30px;
+    padding:30px;
+    color:#5a2a82;
+    font-family:Dancing Script;
+    font-size:20px;
+}
+
+.shayari{
+    background:rgba(255,255,255,0.8);
+    border-radius:20px;
+    padding:15px;
+    margin:15px;
+    max-width:80%;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    font-family:'Noto Nastaliq Urdu';
+    font-size:18px;
+}
+.left{margin-left:0; margin-right:auto;}
+.right{margin-left:auto; margin-right:0;}
+
+button{
+    background:#5a2a82;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff69b4;
+}
+</style>
+</head>                          
+
+<body>
+
+<div class="section">
+<h1>3 Years of Us – Aiz & Hafsa</h1>
+<p style="text-align:center;">From Strangers to soul-friends...</p>
+<p style="text-align:center;"><b>17 Feb 2023 – 17 Feb 2026</b></p>
+</div>
+
+<div class="section">
+<!-- Friendship Paragraphs -->
+<div class="cloud">
+<b>1. We Met When:</b><br>
+Umm 17-Feb-2023… out of nowhere, unexpected message 😭💙  
+Phir normal chat, phir band jaise kabhi baat hi nahi hui… destiny had other plans 🩵✨
+</div>
+
+<div class="cloud">
+<b>2. First Proper Baat:</b><br>
+Mostly papers me he baat hoti thi. October mein roz baat start hui aur mujhe laga band ho jaayega.  
+But apne roz baat ki ❤️🥹
+</div>
+
+<div class="cloud">
+<b>3. First Funny Memory:</b><br>
+Class me copy laa kar di aur bataya he nahi kisko deni 😭  
+Aur camera on reh gaya website online banate waqt – embarrassing + funny combo 😂📸
+</div>
+
+<div class="cloud">
+<b>4. First Fight / Misunderstanding:</b><br>
+18 Dec 2024… 10 din baat nahi karungi.  
+Gussa nahi, disappointment thi k apne mera apne friends me batadiya or menre mana krne k bawajood. Shukar sab theek ho gaya 🩹🤍
+</div>
+
+<div class="cloud">
+<b>5. Best Quality:</b><br>
+Ap apni galti accept karte he, sorry bolte he, sharminda hote he.  
+Unlimited times maaf karungi 🥺💗
+</div>
+
+<div class="cloud">
+<b>7. Most Irritating Word:</b><br>
+MERI NAZUK SAHELIII 😋😜❤️
+</div>
+
+<div class="cloud">
+<b>8. A Moment I'll Never Forget:</b><br>
+Ramzan ki sehri, main ro rahi thi, ap saath thay.  
+“Main yahin hoon, kahin nahi ja raha” – you won my heart 😭❤️
+</div>
+
+<div class="cloud">
+<b>9. How He Changed Me:</b><br>
+Pehle shareef, masoom… ab nahi 😭  
+I still hate boys, except you 🥺💖
+</div>
+
+<div class="cloud">
+<b>10. Why Forever:</b><br>
+Because you feel like home 🏠  
+Because you are my peace 🤍  
+Ap meri zindagi ka wo hissa jo main khona nahi chahti.
+</div>
+</div>
+
+<div class="section">
+<h2>Screenshots of Our Memories</h2>
+<div id="gallery" class="gallery"></div>
+</div>
+
+<div class="section" id="shayariSection">
+<!-- Shayari will shuffle here via JS -->
+</div>
+
+<div class="section final">
+<h2>At Last I Want To Say…</h2>
+Sometimes I feel duniya mein sab change ho jata hai,  
+but ap wahi rehte he 😭❤️‍🩹  
+Mujhe darr lagta hai apko lose karne se,  
+because ap best he, rare he, irreplaceable he💎  
+I am grateful for every laugh, every comfort, every fight, every sorry.  
+Promise he chahe koi aur aaye, ap mera safe place rahengee.  
+Agar ap gaye, shayad duniya same rahe,  
+but bohat umm yk naa 💔  
+Kyun ke ap meri zindagi mein wo roshni hain jo har andhere ko door kar dete hain. Ap meri khushi ka reason hain aur meri muskaan ka sabab hain. Har lamha jo hum saath guzarte hain, woh yaadein meri life ka sabse khaas hissa ban jaati hain. Humari hasi, hamari masti aur chhoti baatein meri life ko itni colorful bana dete hain.
+Because with ap, even simple moments feel magical. Ap meri har weakness ko strength mein badal dete hain. Ap wo dost hain jo hamesha sach bolte hain aur hamesha support karte hain. Mushkil waqt mein apka saath meri himmat ban jata hai.
+I want this friendship forever kyun ke ap meri soul ki mirror hain. Ap meri joys ko double aur sorrows ko half kar dete hain. Ap meri happiness ka anchor aur meri memories ka highlight hain. Without ap, life feels incomplete.
+Ap mere forever dost he, Aiz, aur main hamesha chahungi ke yeh dosti humesha ke liye rahe.
+Thank you for choosing me daily.  
+Thank you for staying.  
+Thank you for being YOU.  
+Forever your nazuk saheli 🥹💖..  
+<div style="text-align:center; margin-top:30px;">
+
+ <button onclick="window.open('https://open.spotify.com/playlist/2dF4UnTlsMJKiODZwFKhV8?si=MDpCpzrlTDOMXC5zQ4SBOQ')" 
+  style="
+    background:#5a2a82;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:40px;
+    font-size:20px;
+    cursor:pointer;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+  ">
+    Click here there's is a surprise for you💋✨❤️
+  </button>
+</div>
+
+</body>
+</html>
+  </p>
+</div>
+<script>
+// ------------------- Shuffle Screenshots -------------------
+let screenshots = [
+  {src:'WhatsApp Image 2026-02-14 at 11.07.12 PM.jpeg', caption:'The way you look at meee AGHHHH🥹💖'},
+  {src:'WhatsApp Image 2026-02-14 at 1.14.18 AM.jpeg', caption:'The first letter you wrote for me 💬'},
+  {src:'WhatsApp Image 2026-02-14 at 1.14.17 AM.jpeg', caption:'💖You were right we are made for eachother 🥹'},
+  {src:'WhatsApp Image 2026-02-14 at 11.18.38 PM.jpeg', caption:'You were lostt in mee rightt? GENTLEMANN 🩵'},
+  {src:'WhatsApp Image 2026-02-14 at 11.25.55 PM.jpeg', caption:'JEALOUS ADMIIII ✨'}
+];
+
+function shuffle(array){
+    for(let i=array.length-1;i>0;i--){
+        const j=Math.floor(Math.random()*(i+1));
+        [array[i],array[j]]=[array[j],array[i]];
+    }
+}
+
+shuffle(screenshots);
+
+let gallery=document.getElementById('gallery');
+screenshots.forEach(s=>{
+    let div=document.createElement('div');
+    div.className='img-box';
+    div.innerHTML=`<div class="cloud">${s.caption}</div><img src="${s.src}">`;
+    gallery.appendChild(div);
+});
+
+// ------------------- Shuffle Shayari -------------------
+let shayari = [
+                              " کوئی غم بھی تیرے پاس نہ ہو❤️‍🩹",
+                             " تیری آنکھیں کبھی اداس نہ ہوں 🥺",
+                            " کبھی تنہائی کا تجھے احساس نہ ہو💝 ",
+                           " تیرے ہونٹوں پہ کبھی پیاس نہ ہو ✨🎀 ",
+                           " تو دعا جو کرے وہ پوری ہو 💕✨",
+                           " اپنوں سے بھی نہ دوری ہو 🙌🤍",
+                           " در پیش تجھے نہ مجبوری ہو 🌟💗",
+                           " خواہش تیری کبھی بھی نہ  ادھوری ہو🩷❤️‍🩹💋"
+];
+
+shuffle(shayari);
+
+let shayariSection=document.getElementById('shayariSection');
+shayari.forEach((s,i)=>{
+    let div=document.createElement('div');
+    div.className='shayari '+(i%2==0?'left':'right');
+    div.innerText=s;
+    shayariSection.appendChild(div);
+});
+</script>
+
+</body> 
+</html>
